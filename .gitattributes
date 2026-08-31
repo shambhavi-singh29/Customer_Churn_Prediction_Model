@@ -1,2 +1,14 @@
-# Auto detect text files and perform LF normalization
+# Auto-detect text files and perform LF normalization
 * text=auto
+
+# Data and Code
+*.csv text
+*.ipynb text
+*.py text
+*.md text
+
+# Binary Files (Documents and Images)
+*.docx binary
+*.pdf binary
+*.png binary
+*.jpg binary
