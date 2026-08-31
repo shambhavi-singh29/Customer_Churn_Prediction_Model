@@ -1,5 +1,3 @@
-# Customer_Churn_Prediction_Model
-
 <h1 align="center">📞 Telecom Customer Churn Prediction & Analysis</h1>
 
 <p align="center">
@@ -17,11 +15,12 @@
 2. [Project Overview](#-project-overview)
 3. [Dataset Description](#-dataset-description)
 4. [Tech Stack & Tools](#-tech-stack--tools)
-5. [Methodology & Workflow](#-methodology--workflow)
-6. [Model Evaluation & Performance](#-model-evaluation--performance)
-7. [Key Business Insights](#-key-business-insights)
-8. [Actionable Recommendations](#-actionable-recommendations)
-9. [Author](#-author)
+5. [Repository Structure & Setup](#-repository-structure--setup)
+6. [Methodology & Workflow](#-methodology--workflow)
+7. [Model Evaluation & Performance](#-model-evaluation--performance)
+8. [Key Business Insights](#-key-business-insights)
+9. [Actionable Recommendations](#-actionable-recommendations)
+10. [Author](#-author)
 
 ---
 
@@ -49,6 +48,17 @@ The following libraries and frameworks were utilized to build the pipeline:
 * **Data Visualization:** Matplotlib, seaborn[cite: 2].
 * **Statistical Analysis:** SciPy[cite: 2].
 * **Machine Learning:** scikit-learn (Logistic Regression, Random Forest, metrics)[cite: 2].
+
+---
+
+## 📁 Repository Structure & Setup
+To ensure clean version control across different file types, this repository utilizes a `.gitattributes` file. It explicitly defines `.csv` datasets and `.ipynb` notebooks as text, while marking our `.docx` reports, exported `.png` plots, and the `.pdf` completion certificate as binary files. 
+
+* `jupyter notebook.ipynb`: The main data science pipeline and code execution[cite: 1].
+* `telecom_churn_raw.csv`: The initial 16-attribute dataset[cite: 1, 2].
+* `report.docx`: Comprehensive write-up of the methodology and business insights[cite: 2].
+* `shambhavi singh - Download Internship Certificate...pdf`: Official verifiable internship credential[cite: 3].
+* `.gitattributes`: Configures Git to properly handle line endings and binary files.
 
 ---
 
